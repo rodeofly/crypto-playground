@@ -10,6 +10,7 @@
 - Démo guidée pas à pas.
 
 ## 🚀 Utilisation
+[Vous pouvez tester ici|https://rodeofly.github.io/crypto-playground/]
 1. Ouvrir `index.html` dans un navigateur moderne (Chrome, Firefox, Edge).
 2. Générer les clés pour Alice et Bob.
 3. Partager les clés publiques.
